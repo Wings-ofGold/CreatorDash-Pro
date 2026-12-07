@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Generated at runtime by the "Create desktop shortcut" button
+creatordash.ico
+
+# Secrets / editor files
+.env
+.vscode/
+.idea/
