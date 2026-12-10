@@ -15,7 +15,7 @@ requirements, and how many videos it will take to get there.
 </div>
 
 <p align="center">
-  <img src="screenshots/light-mode.png" alt="CreatorDash Pro, dark mode" width="49%">
+  <img src="screenshots/dark-mode.png" alt="CreatorDash Pro, dark mode" width="49%">
   <img src="screenshots/light-mode.png" alt="CreatorDash Pro, light mode" width="49%">
 </p>
 
