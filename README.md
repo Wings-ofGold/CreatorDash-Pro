@@ -22,7 +22,7 @@ requirements, and how many videos it will take to get there.
 ---
 
 ## ✨ Features
-
+- **New up comming update 2024
 - 🎬 **Long-form and Shorts goals**: 1,000 subscribers plus 4,000 watch hours (12 months), or 10M Shorts views (90 days)
 - 🎛️ **Live simulator**: adjust views per video, average view duration, video length and upload schedule, and watch the numbers update instantly
 - 📅 **Smart estimate**: how many videos and weeks you need, your target date, and which requirement is your bottleneck
